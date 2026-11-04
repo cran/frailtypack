@@ -1,6 +1,6 @@
-d678248214779bddbc2e47cea4587a85 *DESCRIPTION
+28951582cedc73b46a13c75581555ec1 *DESCRIPTION
 efd3e7c01bf4470981c07bffdf40ad68 *NAMESPACE
-81c9f16b1035e4131c4c792fa7d19882 *NEWS
+af02f1a9084f31a73b650a030265263e *NEWS
 86c171d93976002af3527b883a231c72 *R/Cmeasures.R
 06a41d0e1395de2dd02648cea53d0f66 *R/Diffepoce.R
 1c86bf42097b17346fe7bfe591ecd202 *R/GenfrailtyPenal.R
@@ -122,8 +122,9 @@ ac6c85e61e857ee741af5ea8486d2145 *R/timedep.names.R
 ff56af1d1c89ed8e553588a30ff78f2c *R/trivPenalNL.R
 c4c6c8f56f0fb125a9f0ad5f36a78a9d *R/waldtest.R
 a71112d82c50e5ebb93969d293107e37 *R/wts.R
+c0b33690cafdb72582ed2156b48a678d *README.md
 f91b833a47c5f27a322ef5bb3b334461 *THANKS
-e6cef916c1f8162f832f6981e080dbe8 *build/vignette.rds
+877a97c9641ab1e26b0c1d671301d1aa *build/vignette.rds
 c741da6526ad82db9428758380b5fc7c *data/CPRSKbmtcrr.rda
 1faabe884a1f3c5a3dcaab55f6267ed6 *data/Paq810.rda
 f9b9c4d9d73247b5e38d320cd587b621 *data/bcos.rda
@@ -151,9 +152,8 @@ dc2fad1ed12f361136108038f6b88eeb *demo/frailtypack_multivPenal.R
 ff5bcb421316a8fb4e02f18802c304b1 *demo/frailtypack_nestedPenal.R
 85a4573047ecc5572559d00c3fcba03b *inst/CITATION
 35eb7c34e9bd9e4a0330bf6f09a3669a *inst/doc/Package_summary.Rmd
-6abfea12cf47043408b9f57c83344aef *inst/doc/Package_summary.html
+b53ba8db102dd17449d2dc37072c8825 *inst/doc/Package_summary.html
 0c835405d74fbeb4b31de0c086991f4f *inst/shiny_frailtypack/app.R
-8124c0a8b870cd4a9f3886a043b0e305 *inst/shiny_frailtypack/rsconnect/shinyapps.io/frailtypack-pkg/shiny_frailtypack.dcf
 38c8647d4859db6a4dc5024411f9c90d *man/CPRSKbmtcrr.Rd
 cad71bd0140bc1f088c8a149ad770f20 *man/Cmeasures.Rd
 f99c7ada2e857486f83eeb7c73083247 *man/Diffepoce.Rd
@@ -455,6 +455,9 @@ bd8bfac9a3be600b98d24cdfc70cfa8c *src/somme.f90
 250a36dba29d09d293444432531c25a3 *src/surrosim.f90
 c5781e4c2d506e3e16152ae3bcb28964 *src/survival.f90
 fb488d9a73269b24baad4ac39aae0b5c *src/test.f90
+ff179fb5e1ceb8aae678ab378cc2e096 *tests/testthat.R
+a6fa4b6ef03db7a79754267cf6b2c791 *tests/testthat/test-basic.R
+5686ddbac65a2280d7b608ef0efbd07b *tests/testthat/test-frailtyPenal.R
 35eb7c34e9bd9e4a0330bf6f09a3669a *vignettes/Package_summary.Rmd
 0deda243021ac0cccf8a4ebe9079ff53 *vignettes/blue_x.png
 2b146366e81a7e0f6f9bd3be37ba6b30 *vignettes/orange_x.png

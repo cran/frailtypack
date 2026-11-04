@@ -1,7 +1,7 @@
 Package: frailtypack
 Title: Shared, Joint (Generalized) Frailty Models; Surrogate Endpoints
-Version: 3.8.1
-Date: 2026-08-24
+Version: 3.8.2
+Date: 2026-11-02
 Authors@R: c(
     person("Virginie", "Rondeau", , "virginie.rondeau@u-bordeaux.fr", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0001-7109-4831")),
@@ -107,18 +107,19 @@ Description: The following several classes of frailty models using a
     transitions. Left-truncated and right-censored data are allowed. Moreover, the package can be used with its shiny
     application, in a local mode or by following the link below.
 License: GPL (>= 2.0)
-URL:
-        https://virginie1rondeau.wixsite.com/virginierondeau/software-frailtypack
+URL: https://github.com/vrondeau/frailtypack,
         https://frailtypack-pkg.shinyapps.io/shiny_frailtypack/
+BugReports: https://github.com/vrondeau/frailtypack/issues
 Depends: boot, doBy, MASS, R (>= 3.5.0), survC1, survival
 Imports: graphics, matrixcalc, nlme, rootSolve, shiny, splines,
         statmod, stats, utils, dplyr, marqLevAlg, tidyr,
-Suggests: knitr, timereg, rmarkdown
+Suggests: knitr, timereg, rmarkdown, testthat (>= 3.0.0)
 VignetteBuilder: knitr
-Date/Publication: 2026-08-25 11:10:10 UTC
 Encoding: UTF-8
 LazyLoad: no
 NeedsCompilation: yes
-Packaged: 2026-08-24 17:05:48 UTC; virginie
-Repository: CRAN
 Config/roxygen2/version: 8.1.0
+Config/testthat/edition: 3
+Packaged: 2026-11-04 17:19:05 UTC; virginie
+Repository: CRAN
+Date/Publication: 2026-11-04 18:20:02 UTC
